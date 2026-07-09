@@ -44,15 +44,8 @@ Start from `POSTS.slice()`. For each key in `ALLOWED_FILTERS` (`author`, `tag`) 
 ```bash
 npm install
 npm test      # runs the Jasmine spec against your index.js
-npm start     # optional: serves GET /feed on http://localhost:3000
 ```
-Try the endpoint once it runs:
-```bash
-curl "http://localhost:3000/feed?page=2&limit=2"
-curl "http://localhost:3000/feed?tag=backend&sort=score&order=desc"
-curl "http://localhost:3000/feed?mode=cursor&limit=2"
-curl "http://localhost:3000/feed?sort=password"   # 400 — not whitelisted
-```
+
 
 The tests (`spec/pagination.Spec.js`) verify:
 1. **Offset** pagination returns the correct page via skip and take.
