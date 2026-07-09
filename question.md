@@ -1,18 +1,13 @@
-# Node.js Express: Pagination, Filtering & Sorting
 
-## Problem Statement
 
-You are building the feed endpoint for **Threadbase**, a developer discussion platform. Right now `listPosts(query)` returns the **entire store** — unpaginated, unfiltered, unsorted. With six seeded posts this looks fine. With a million posts it is an outage.
+You are building the feed endpoint for a developer discussion platform. Right now `listPosts(query)` returns the **entire store** — unpaginated, unfiltered, unsorted. With six seeded posts this looks fine. With a million posts it is an outage.
 
 Your task is to turn `listPosts` into a real list endpoint that supports **offset and cursor pagination**, **whitelisted filtering**, and **whitelisted sorting** — all driven safely from a query object that mirrors `req.query`.
-
----
 
 ## Files to Edit
 
 * `index.js`: **This is the only file you need to modify.** It contains the in-memory store, the whitelists, cursor helpers, and the `listPosts` function with TODO markers.
 
----
 
 ## Tasks
 
@@ -43,7 +38,6 @@ Your task is to turn `listPosts` into a real list endpoint that supports **offse
      - `offset = (page - 1) * limit`
      - Return `{ data, meta: { total, page, limit, pages } }`.
 
----
 
 ## Input Example
 
@@ -71,7 +65,6 @@ listPosts({ sort: 'password' })
 { data: [{id:6,...},{id:5,...}], meta: { hasMore: true, nextCursor: 'NQ==' } }
 ```
 
----
 
 ## How to Test Your Solution
 
