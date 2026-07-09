@@ -1,12 +1,18 @@
-You are building the feed endpoint for **Threadbase**, a developer discussion platform. Right now `listPosts(query)` returns the **entire store** — unpaginated, unfiltered, unsorted. With six seeded posts this looks fine. With a million posts it is an outage.
+# Pagination, Filtering & Sorting
+
+## Problem Statement
+
+You are building the feed endpoint for a developer discussion platform. Right now `listPosts(query)` returns the **entire store** — unpaginated, unfiltered, unsorted. With six seeded posts this looks fine. With a million posts it is an outage.
 
 Your task is to turn `listPosts` into a real list endpoint that supports **offset and cursor pagination**, **whitelisted filtering**, and **whitelisted sorting** — all driven safely from a query object that mirrors `req.query`.
 
+---
 
 ## Files to Edit
 
 * `index.js`: **This is the only file you need to modify.** It contains the in-memory store, the whitelists, cursor helpers, and the `listPosts` function with TODO markers.
 
+---
 
 ## Tasks
 
@@ -37,6 +43,7 @@ Your task is to turn `listPosts` into a real list endpoint that supports **offse
      - `offset = (page - 1) * limit`
      - Return `{ data, meta: { total, page, limit, pages } }`.
 
+---
 
 ## Input Example
 
@@ -71,6 +78,7 @@ listPosts({ sort: 'password' })
 { data: [{id:2,...},{id:1,...}], meta: { hasMore: false, nextCursor: 'MQ==' } }
 ```
 
+---
 
 ## Test Cases and Marks Distribution
 
@@ -89,6 +97,7 @@ listPosts({ sort: 'password' })
 
 > These map to five LU behaviours: **offset paging correct** · **cursor stable across inserts** · **filters whitelisted** · **sort whitelisted + rejection** · **metadata returned correctly**.
 
+---
 
 ## Success Tips
 
@@ -99,6 +108,7 @@ listPosts({ sort: 'password' })
 * **Use `id` as a tiebreaker when sorting.** Without it, ties in `createdAt` or `score` make the order non-deterministic, and cursor pagination breaks.
 * **Filter first, then paginate.** The metadata (`total`, `pages`, `nextCursor`) must describe the **filtered** set, not the whole table.
 
+---
 
 ## How to Test Your Solution
 
