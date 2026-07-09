@@ -1,0 +1,26 @@
+{
+  "name": "feed-pagination",
+  "version": "1.0.0",
+  "description": "Pagination, Filtering & Sorting — add offset + cursor pagination, whitelisted filtering, and whitelisted sorting to a list endpoint.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node app.js",
+    "test": "npm i && node spec/run-jasmine.js"
+  },
+  "keywords": [
+    "express",
+    "pagination",
+    "cursor",
+    "offset",
+    "filtering",
+    "sorting"
+  ],
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "jasmine": "^5.13.0",
+    "jasmine-reporters": "^2.5.2"
+  }
+}
