@@ -5,7 +5,7 @@ function ids(result) {
   return result.data.map((p) => p.id);
 }
 
-describe('Pagination, Filtering & Sorting (Threadbase feed)', () => {
+describe('Pagination, Filtering & Sorting', () => {
   beforeEach(() => resetStore());
 
   // Test 1 — Offset pagination returns the correct page via skip and take.
