@@ -1,0 +1,17 @@
+{
+  "name": "feed-pagination",
+  "version": "1.0.0",
+  "description": "Pagination, Filtering & Sorting — offset + cursor pagination, whitelisted filtering and sorting over an in-memory store.",
+  "main": "index.js",
+  "scripts": {
+    "test": "npm i && node spec/run-jasmine.js"
+  },
+  "keywords": ["nodejs", "pagination", "cursor", "offset", "filtering", "sorting"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {},
+  "devDependencies": {
+    "jasmine": "^5.1.0",
+    "jasmine-reporters": "^2.5.2"
+  }
+}
